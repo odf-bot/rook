@@ -1,6 +1,6 @@
 module github.com/rook/rook/pkg/apis
 
-go 1.20
+go 1.20.12
 
 require (
 	github.com/hashicorp/vault/api v1.10.0

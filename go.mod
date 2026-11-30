@@ -1,6 +1,6 @@
 module github.com/rook/rook
 
-go 1.20
+go 1.20.12
 
 replace github.com/rook/rook/pkg/apis => ./pkg/apis
 
