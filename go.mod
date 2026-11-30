@@ -1,6 +1,6 @@
 module github.com/rook/rook
 
-go 1.20
+go 1.20.12
 
 require (
 	github.com/IBM/keyprotect-go-client v0.12.2
